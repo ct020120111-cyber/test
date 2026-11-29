@@ -1,0 +1,31 @@
+[BOOT] 1.py STARTED
+[BOOT 01] Python 3.15.2
+[BOOT] script=c:\Users\111\Documents\onluyen-web-test\app.py
+[BOOT] cwd=C:\Users\111\AppData\Local\Programs\antigravity
+[BOOT] argv=['-']
+[BOOT 02] Imports loaded
+[BOOT] 1.py STARTED
+[BOOT 01] Python 3.15.2
+[BOOT] script=c:\Users\111\Documents\onluyen-web-test\app.py
+[BOOT] cwd=C:\Users\111\AppData\Local\Programs\antigravity
+[BOOT] argv=['c:\\Users\\111\\Documents\\onluyen-web-test\\app.py']
+[BOOT 02] Imports loaded
+[BOOT] Dashboard tool started
+Traceback (most recent call last):
+  File "<stdin>", line 45, in <module>
+AssertionError: Health check failed: None
+
+[BOOT] 1.py STARTED
+[BOOT 01] Python 3.15.2
+[BOOT] script=c:\Users\111\Documents\onluyen-web-test\app.py
+[BOOT] cwd=C:\Users\111\AppData\Local\Programs\antigravity
+[BOOT] argv=['c:\\Users\\111\\Documents\\onluyen-web-test\\app.py']
+[BOOT 02] Imports loaded
+[BOOT] Dashboard tool started
+[BOOT] 1.py STARTED
+[BOOT 01] Python 3.15.2
+[BOOT] script=C:\Users\111\Documents\onluyen-web-test\app.py
+[BOOT] cwd=C:\Users\111\Documents\onluyen-web-test
+[BOOT] argv=['C:\\Users\\111\\Documents\\onluyen-web-test\\app.py']
+[BOOT 02] Imports loaded
+[BOOT] Dashboard tool started

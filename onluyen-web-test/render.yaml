@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: onluyen-web-test
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python app.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: WEB_MODE
+        value: "1"
+      - key: ONLUYEN_DATA_DIR
+        value: /tmp/onluyen_data
